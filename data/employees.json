@@ -1,0 +1,124 @@
+{
+    "employees": [
+        {
+            "id": 1,
+            "name": "Alice Johnson",
+            "skills": ["Python", "Machine Learning", "AWS"],
+            "experience_years": 5,
+            "projects": ["E-commerce Recommendation System", "Healthcare Dashboard"],
+            "availability": "available"
+        },
+        {
+            "id": 2,
+            "name": "Bob Smith",
+            "skills": ["Java", "Spring Boot", "Docker"],
+            "experience_years": 3,
+            "projects": ["Microservices Architecture", "CI/CD Pipeline Setup"],
+            "availability": "busy"
+        },
+        {
+            "id": 3,
+            "name": "Sarah Chen",
+            "skills": ["TensorFlow", "PyTorch", "Medical Data"],
+            "experience_years": 6,
+            "projects": ["Medical Diagnosis Platform", "Patient Monitoring System"],
+            "availability": "available"
+        },
+        {
+            "id": 4,
+            "name": "Michael Rodriguez",
+            "skills": ["Python", "scikit-learn", "HIPAA Compliance"],
+            "experience_years": 4,
+            "projects": ["Patient Risk Prediction System", "Healthcare CRM"],
+            "availability": "available"
+        },
+        {
+            "id": 5,
+            "name": "Emma Davis",
+            "skills": ["React", "JavaScript", "CSS"],
+            "experience_years": 2,
+            "projects": ["E-commerce Frontend", "Social Media Dashboard"],
+            "availability": "available"
+        },
+        {
+            "id": 6,
+            "name": "James Lee",
+            "skills": ["React Native", "TypeScript", "Firebase"],
+            "experience_years": 3,
+            "projects": ["Mobile Banking App", "Fitness Tracker"],
+            "availability": "busy"
+        },
+        {
+            "id": 7,
+            "name": "Priya Patel",
+            "skills": ["AWS", "Docker", "Kubernetes"],
+            "experience_years": 5,
+            "projects": ["Cloud Migration", "Containerized Deployment"],
+            "availability": "available"
+        },
+        {
+            "id": 8,
+            "name": "Liam Brown",
+            "skills": ["Python", "Django", "PostgreSQL"],
+            "experience_years": 4,
+            "projects": ["Inventory Management", "HR Portal"],
+            "availability": "available"
+        },
+        {
+            "id": 9,
+            "name": "Olivia White",
+            "skills": ["Java", "Android", "REST APIs"],
+            "experience_years": 3,
+            "projects": ["Travel Booking App", "Smart Home Controller"],
+            "availability": "busy"
+        },
+        {
+            "id": 10,
+            "name": "Noah Taylor",
+            "skills": ["Python", "AWS", "Machine Learning"],
+            "experience_years": 6,
+            "projects": ["Fraud Detection Model", "Supply Chain Optimization"],
+            "availability": "available"
+        },
+        {
+            "id": 11,
+            "name": "Sophia Martinez",
+            "skills": ["React Native", "Node.js", "MongoDB"],
+            "experience_years": 2,
+            "projects": ["Event Planner App", "Chat Application"],
+            "availability": "available"
+        },
+        {
+            "id": 12,
+            "name": "Ethan Wilson",
+            "skills": ["Python", "Flask", "SQL"],
+            "experience_years": 3,
+            "projects": ["Customer Support Bot", "Data Analytics Dashboard"],
+            "availability": "busy"
+        },
+        {
+            "id": 13,
+            "name": "Isabella Nguyen",
+            "skills": ["AWS", "Docker", "Terraform"],
+            "experience_years": 4,
+            "projects": ["Infrastructure Automation", "Cloud Security Framework"],
+            "availability": "available"
+        },
+        {
+            "id": 14,
+            "name": "Mason Kim",
+            "skills": ["JavaScript", "React", "GraphQL"],
+            "experience_years": 3,
+            "projects": ["Content Management System", "E-learning Platform"],
+            "availability": "available"
+        },
+        {
+            "id": 15,
+            "name": "Ava Gupta",
+            "skills": ["Python", "TensorFlow", "Data Science"],
+            "experience_years": 5,
+            "projects": ["Predictive Analytics Tool", "Healthcare Insights"],
+            "availability": "busy"
+        }
+    ]
+}
